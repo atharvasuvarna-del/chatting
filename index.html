@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="style.css" >
+    <title>Chat</title>
+</head>
+<body>
+    <div id = 'app'>
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" id = 'menu'><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M4 6H20M4 12H20M4 18H20" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+        <header id="sidebar">
+            
+            <nav>
+                <div id="logo">CHAT</div>
+                <input id="connect" placeholder="Connect..." class="input"/>
+                <ul id = 'allchats'>
+                </ul>
+            </nav>
+        </header>
+        <div id="inner-content">
+            <div id="chat" class="message-box"></div>
+            <div id="input-wrapper" class="input-wrapper">
+                <input id="message" placeholder="Type a message..." class="input"/>
+                <button id="submit" class="submit-button">➤</button>
+            </div>
+        </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
